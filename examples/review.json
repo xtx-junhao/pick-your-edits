@@ -1,0 +1,67 @@
+{
+  "title": "阅览室里的 9 分钟",
+  "ui": "zh",
+  "round": "pick-your-edits-01",
+  "sources": [
+    "source.md"
+  ],
+  "items": [
+    {
+      "id": "R1",
+      "title": "多停留的 9 分钟，能归因于插座吗？",
+      "where": "结果 · 第 1 段",
+      "issue": "两组的平均值相差 9 分钟。观察记录无法排除房间位置等其他差异。",
+      "context": "每组 4 间阅览室、40 次到访。每桌有两个插座的一组平均停留 41 分钟，每桌有一个插座的一组为 32 分钟。",
+      "how": "一种写法给出两组均值，另一种突出差值。点眼睛可先试读，点采纳才会选定。中英文共用一个决定。",
+      "options": [
+        "列出均值",
+        "突出差值"
+      ],
+      "rows": [
+        {
+          "label": "结果 · 中文",
+          "lang": "zh",
+          "before": {
+            "text": "多一个插座让读者多停留了 9 分钟。我们观察了 8 间阅览室。",
+            "mark": [
+              "让"
+            ]
+          },
+          "after": [
+            "在观察的 8 间阅览室中，4 间每桌有两个插座，另 4 间每桌有一个插座。两组每次到访的平均停留时间分别为 41 分钟和 32 分钟。",
+            "在观察的 8 间阅览室中，4 间每桌有两个插座，另 4 间每桌有一个插座。前一组的平均停留时间比后一组长 9 分钟。"
+          ]
+        },
+        {
+          "label": "Results · English",
+          "lang": "en",
+          "before": {
+            "text": "An extra outlet made readers stay 9 minutes longer. We observed eight reading rooms.",
+            "mark": [
+              "made"
+            ]
+          },
+          "after": [
+            "Of the eight reading rooms we observed, four had two outlets per table and four had one. Visits to the two groups of rooms averaged 41 and 32 minutes, respectively.",
+            "Of the eight reading rooms we observed, four had two outlets per table and four had one. Visits lasted 9 minutes longer on average in the rooms with two outlets per table."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "title": "表题说明比较口径",
+      "where": "表 1 · 标题",
+      "issue": "原标题没有说明按什么分组，也未说明统计量。",
+      "rows": [
+        {
+          "label": "表 1",
+          "before": "表 1　阅览室停留时间",
+          "after": [
+            "表 1　不同插座配置下的平均停留时间（分钟/次）"
+          ]
+        }
+      ]
+    }
+  ]
+}
